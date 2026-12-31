@@ -1,0 +1,16 @@
+# Build outputs (published via GitHub Releases)
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+
+# IDE & user files
+.vs/
+*.user
+*.suo
+*.cache
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
